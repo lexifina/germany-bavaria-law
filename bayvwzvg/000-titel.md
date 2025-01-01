@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 11. November 1970
 (BayRS II S. 232)
 BayRS 2010-2-I
-Bayerisches Verwaltungszustellungs- und Vollstreckungsgesetz (VwZVG) in der in der Bayerischen Rechtssammlung (BayRS 2010-2-I) veröffentlichten bereinigten Fassung, das zuletzt durch § 2 des Gesetzes vom 23. Dezember 2024 (GVBl. S. 599) geändert worden ist
+Bayerisches Verwaltungszustellungs- und Vollstreckungsgesetz (VwZVG) in der in der Bayerischen Rechtssammlung (BayRS 2010-2-I) veröffentlichten bereinigten Fassung, das zuletzt durch § 5 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 2 G zur Änd. des G zur Ausführung der Verwaltungsgerichtsordnung vom 27.12.1991 (GVBl. S. 494)
 2. Art. 6 Abs. 3 G zur Ausführung des BetreuungsG vom 27.12.1991 (GVBl. S. 496)
@@ -22,3 +22,4 @@ Bayerisches Verwaltungszustellungs- und Vollstreckungsgesetz (VwZVG) in der in d
 15. § 1 Abs. 26 V zur Anpassung des Landesrechts an die geltende Geschäftsverteilung vom 26.3.2019 (GVBl. S. 98)
 16. § 4 G zur Änderung des Gesetzes zur Ausführung des Betreuungsgesetzes und weiterer Rechtsvorschriften vom 23.12.2022 (GVBl. S. 718)
 17. § 2 G zur Änd. des Bayerischen VerwaltungsverfahrensG und weiterer Rechtsvorschriften vom 23.12.2024 (GVBl. S. 599)
+18. § 5 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
