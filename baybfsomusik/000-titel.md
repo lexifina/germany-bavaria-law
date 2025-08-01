@@ -3,7 +3,7 @@
 Vom 30. September 2008
 (GVBl. S. 806)
 BayRS 2236-4-1-3-K
-Berufsfachschulordnung Musik (BFSO Musik) vom 30. September 2008 (GVBl. S. 806, BayRS 2236-4-1-3-K), die zuletzt durch § 7 der Verordnung vom 4. Juli 2025 (GVBl. S. 298) geändert worden ist
+Berufsfachschulordnung Musik (BFSO Musik) vom 30. September 2008 (GVBl. S. 806, BayRS 2236-4-1-3-K), die zuletzt durch § 23 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 1 ÄndV vom 15.4.2013 (GVBl. S. 239)
 2. § 1 Nr. 261 V zur Anpassung des LandesR an die geltende Geschäftsverteilung vom 22.7.2014 (GVBl. S. 286)
@@ -13,3 +13,4 @@ Berufsfachschulordnung Musik (BFSO Musik) vom 30. September 2008 (GVBl. S. 806, 
 6. V zur Änderung der Berufsfachschulordnung Musik vom 4.8.2017 (GVBl. S. 429)
 7. § 1 Abs. 232 V zur Anpassung des Landesrechts an die geltende Geschäftsverteilung vom 26.3.2019 (GVBl. S. 98)
 8. § 7 Verordnung zur Änderung der Verordnung Zulassungs- und Ausbildungsordnung berufliche Schulen und weiterer Rechtsvorschriften vom 4.7.2025 (GVBl. S. 298)
+9. § 23 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
