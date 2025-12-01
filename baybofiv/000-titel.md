@@ -3,7 +3,7 @@
 Vom 1. Dezember 1995
 (GVBl. S. 825)
 BayRS 793-7-L
-Bodenseefischereiverordnung (BoFiV) vom 1. Dezember 1995 (GVBl. S. 825, BayRS 793-7-L), die zuletzt durch Verordnung vom 18. September 2025 (GVBl. S. 537) geändert worden ist
+Bodenseefischereiverordnung (BoFiV) vom 1. Dezember 1995 (GVBl. S. 825, BayRS 793-7-L), die zuletzt durch Verordnung vom 20. Oktober 2026 (GVBl. S. 716) geändert worden ist
 Änderungen
 1. § 1 ÄndV vom 29.10.1997 (GVBl. S. 741)
 2. § 1 Zweite ÄndV vom 4.11.1999 (GVBl. S. 476)
@@ -29,3 +29,4 @@ Bodenseefischereiverordnung (BoFiV) vom 1. Dezember 1995 (GVBl. S. 825, BayRS 79
 22. § 1 V zur Änderung der Bodenseefischereiverordnung und der Verordnung zur Ausführung des Bayerischen Fischereigesetzes vom 1.9.2022 (GVBl. S. 629)
 23. V zur Änderung der Bodenseefischereiverordnung vom 5.10.2023 (GVBl. S. 596)
 24. Verordnung zur Änderung der Bodenseefischereiverordnung vom 18.9.2025 (GVBl. S. 537)
+25. Verordnung zur Änderung der Bodenseefischereiverordnung vom 20.10.2026 (GVBl. S. 716)
