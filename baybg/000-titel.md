@@ -3,7 +3,7 @@
 Vom 29. Juli 2008
 (GVBl. S. 500)
 BayRS 2030-1-1-F
-Bayerisches Beamtengesetz (BayBG) vom 29. Juli 2008 (GVBl. S. 500, BayRS 2030-1-1-F), das zuletzt durch § 44 des Gesetzes vom 26. März 2026 (GVBl. S. 75) geändert worden ist
+Bayerisches Beamtengesetz (BayBG) vom 29. Juli 2008 (GVBl. S. 500, BayRS 2030-1-1-F), das zuletzt durch § 2 des Gesetzes vom 26. November 2026 (GVBl. S. 709) geändert worden ist
 Änderungen
 1. Art. 9 BezügeanpassungsG 2009/2010 vom 27.7.2009 (GVBl. S. 348)
 2. § 2 G zur Änderung des Bayer. DisziplinarG, des Bayer. BeamtenG und des Bayer. PersonalvertretungsG vom 8.12.2009 (GVBl. S. 605)
@@ -36,3 +36,4 @@ Bayerisches Beamtengesetz (BayBG) vom 29. Juli 2008 (GVBl. S. 500, BayRS 2030-1-
 29. Verordnung zur Änderung des Bayerischen Beamtengesetzes vom 7.10.2025 (GVBl. S. 547)
 30. §§ 1 und 2 Gesetz zur Änderung dienstrechtlicher Vorschriften vom 23.12.2025 (GVBl. S. 643)
 31. § 44 Viertes Modernisierungsgesetz Bayern vom 26.3.2026 (GVBl. S. 75)
+32. § 2 Gesetz zur Änderung des Bayerischen Erwachsenenbildungsförderungsgesetzes und des Bayerischen Beamtengesetzes vom 26.11.2026 (GVBl. S. 709)
