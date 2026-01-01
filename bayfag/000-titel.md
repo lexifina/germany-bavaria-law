@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 16. April 2013
 (GVBl. S. 210)
 BayRS 605-1-F
-Bayerisches Finanzausgleichsgesetz (BayFAG) in der Fassung der Bekanntmachung vom 16. April 2013 (GVBl. S. 210, BayRS 605-1-F), das zuletzt durch die §§ 1 und 2 des Gesetzes vom 8. Mai 2026 (GVBl. S. 250) geändert worden ist
+Bayerisches Finanzausgleichsgesetz (BayFAG) in der Fassung der Bekanntmachung vom 16. April 2013 (GVBl. S. 210, BayRS 605-1-F), das zuletzt durch § 2 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 750) geändert worden ist
 Änderungen
 1. § 1 Finanzausgleichsänderungsgesetz 2014 vom 23.5.2014 (GVBl. S. 187)
 2. § 1 Finanzausgleichsänderungsgesetz 2015 vom 17.12.2014 (GVBl. S. 549)
@@ -24,3 +24,4 @@ Bayerisches Finanzausgleichsgesetz (BayFAG) in der Fassung der Bekanntmachung vo
 17. §§ 5, 6 G zur Änd. des GesundheitsdienstG und weiterer Rechtsvorschriften vom 23.12.2024 (GVBl. S. 632)
 18. § 1 Finanzausgleichsänderungsgesetz 2025 vom 28.4.2025 (GVBl. S. 105)
 19. §§ 1, 2 Finanzausgleichsänderungsgesetz 2026 vom 8.5.2026 (GVBl. S. 250)
+20. § 2 Gesetz zur Änderung des Pflege- und Wohnqualitätsgesetzes und weiterer Rechtsvorschriften vom 8.12.2026 (GVBl. S. 750)
