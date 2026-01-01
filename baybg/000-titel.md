@@ -37,3 +37,4 @@ Bayerisches Beamtengesetz (BayBG) vom 29. Juli 2008 (GVBl. S. 500, BayRS 2030-1-
 30. §§ 1 und 2 Gesetz zur Änderung dienstrechtlicher Vorschriften vom 23.12.2025 (GVBl. S. 643)
 31. § 44 Viertes Modernisierungsgesetz Bayern vom 26.3.2026 (GVBl. S. 75)
 32. § 2 Gesetz zur Änderung des Bayerischen Erwachsenenbildungsförderungsgesetzes und des Bayerischen Beamtengesetzes vom 26.11.2026 (GVBl. S. 709)
+33. Verordnung zur Änderung des Bayerischen Beamtengesetzes vom 16.11.2026 (GVBl. S. 836)
