@@ -3,7 +3,7 @@
 Vom 23. Januar 1997
 (GVBl. S. 11)
 BayRS 2230-7-1-1-K
-Ausführungsverordnung Schulfinanzierungsgesetz (AVBaySchFG) vom 23. Januar 1997 (GVBl. S. 11, BayRS 2230-7-1-1-K), die zuletzt durch § 4 der Verordnung vom 1. Juli 2026 (GVBl. S. 425) geändert worden ist
+Ausführungsverordnung Schulfinanzierungsgesetz (AVBaySchFG) vom 23. Januar 1997 (GVBl. S. 11, BayRS 2230-7-1-1-K), die zuletzt durch Verordnung vom 11. November 2026 (GVBl. S. 720) geändert worden ist
 Änderungen
 1. ÄndV vom 30.6.1997 (GVBl. S. 221)
 2. § 50 Fachakademieordnung Hauswirtschaft vom 18.6.1998 (GVBl. S. 361)
@@ -44,3 +44,4 @@ Ausführungsverordnung Schulfinanzierungsgesetz (AVBaySchFG) vom 23. Januar 1997
 37. V zur Änd. der AusführungsV SchulfinanzierungsG vom 28.1.2025 (GVBl. S. 50)
 38. Art. 19 und 20 Haushaltsgesetz 2026/2027 vom 8.5.2026 (GVBl. S. 208)
 39. § 4 Verordnung zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 1.7.2026 (GVBl. S. 425)
+40. Verordnung zur Änderung der Ausführungsverordnung Schulfinanzierungsgesetz vom 11.11.2026 (GVBl. S. 720)
