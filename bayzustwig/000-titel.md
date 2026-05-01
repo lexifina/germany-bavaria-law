@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 24. Januar 2005
 (GVBl. S. 17)
 BayRS 700-2-W
-Bayerisches Gesetz über wirtschafts-, energiewirtschafts- und vergaberechtliche Vorschriften (BayWiVG) in der Fassung der Bekanntmachung vom 24. Januar 2005 (GVBl. S. 17, BayRS 700-2-W), das zuletzt durch § 2 des Gesetzes vom 22. Mai 2026 (GVBl. S. 266) geändert worden ist
+Bayerisches Gesetz über wirtschafts-, energiewirtschafts- und vergaberechtliche Vorschriften (BayWiVG) in der Fassung der Bekanntmachung vom 24. Januar 2005 (GVBl. S. 17, BayRS 700-2-W), das zuletzt durch § 31 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 1 ÄndG vom 10.3.2006 (GVBl. S. 122)
 2. § 2 G zur Änd. des G über das öffentl. Versorgungswesen und zur Änd. versicherungsrechtl. Vorschriften vom 24.5.2007 (GVBl. S. 344)
@@ -24,3 +24,4 @@ Bayerisches Gesetz über wirtschafts-, energiewirtschafts- und vergaberechtliche
 15. § 1 Gesetz zur Änderung des Bayerischen Gesetzes über wirtschafts- und vergaberechtliche Vorschriften und der Zuständigkeitsverordnung vom 23.12.2025 (GVBl. S. 663)
 16. § 7 Gesetz zur Förderung der Verteidigungsindustrie in Bayern vom 23.4.2026 (GVBl. S. 190)
 17. § 2 Gesetz zur Änderung des Gesetzes zur Ausführung des Flurbereinigungsgesetzes und zur Änderung des Bayerischen Gesetzes über wirtschafts-, energiewirtschafts- und vergaberechtliche Vorschriften vom 22.5.2026 (GVBl. S. 266)
+18. § 31 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
