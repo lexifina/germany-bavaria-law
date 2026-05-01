@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 14. August 2007
 (GVBl. S. 588)
 BayRS 2132-1-B
-Bayerische Bauordnung (BayBO) in der Fassung der Bekanntmachung vom 14. August 2007 (GVBl. S. 588, BayRS 2132-1-B), die zuletzt durch § 2 des Gesetzes vom 23. April 2026 (GVBl. S. 190) geändert worden ist
+Bayerische Bauordnung (BayBO) in der Fassung der Bekanntmachung vom 14. August 2007 (GVBl. S. 588, BayRS 2132-1-B), das zuletzt durch Gesetz vom 8. Dezember 2026 (GVBl. S. 745) geändert worden ist
 Änderungen
 1. § 7 G zur Änd. des Bayerischen BehindertengleichstellungsG und anderer Rechtsvorschriften vom 22.7.2008 (GVBl. S. 479)
 2. § 1 ÄndG vom 28.5.2009 (GVBl. S. 218)
@@ -40,3 +40,4 @@ Bayerische Bauordnung (BayBO) in der Fassung der Bekanntmachung vom 14. August 2
 33. § 3 Gesetz zur Änderung des Bayerischen Straßen- und Wegegesetzes und weiterer Rechtsvorschriften vom 23.12.2025 (GVBl. S. 699)
 34. § 6 Viertes Modernisierungsgesetz Bayern vom 26.3.2026 (GVBl. S. 75)
 35. § 2 Gesetz zur Förderung der Verteidigungsindustrie in Bayern vom 23.4.2026 (GVBl. S. 190)
+36. Bayerisches Bauturbo-Gesetz vom 8.12.2026 (GVBl. S. 745)
