@@ -3,7 +3,7 @@
 Vom 5. August 2022
 (GVBl. S. 414)
 BayRS 2210-1-3-WK
-Bayerisches Hochschulinnovationsgesetz (BayHIG) vom 5. August 2022 (GVBl. S. 414, BayRS 2210-1-3-WK), das zuletzt durch die Art. 15 und 16 des Gesetzes vom 8. Mai 2026 (GVBl. S. 208) geändert worden ist
+Bayerisches Hochschulinnovationsgesetz (BayHIG) vom 5. August 2022 (GVBl. S. 414, BayRS 2210-1-3-WK), das zuletzt durch § 19 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 3 G zur Änd. des Bayer. UniversitätsklinikaG und weiterer Rechtsvorschriften vom 23.12.2022 (GVBl. S. 709)
 2. § 3 G zur Änd. des Bayer. DenkmalschutzG und weiterer Rechtsvorschriften vom 23.6.2023 (GVBl. S. 251)
@@ -15,3 +15,4 @@ Bayerisches Hochschulinnovationsgesetz (BayHIG) vom 5. August 2022 (GVBl. S. 414
 8. § 26 Viertes Modernisierungsgesetz Bayern vom 26.3.2026 (GVBl. S. 75)
 9. Bek. der Entsch. des BayVerfGH – Vf. 3-VII-25 vom 3.3.2026 (GVBl. S. 184)
 10. Art. 15 und 16 Haushaltsgesetz 2026/2027 vom 8.5.2026 (GVBl. S. 208)
+11. § 19 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
