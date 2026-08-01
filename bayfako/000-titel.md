@@ -3,7 +3,7 @@
 Vom 9. Mai 2017
 (GVBl. S. 118)
 BayRS 2236-9-1-4-K
-Fachakademieordnung (FakO) vom 9. Mai 2017 (GVBl. S. 118, BayRS 2236-9-1-4-K), die zuletzt durch § 8 der Verordnung vom 19. Juni 2026 (GVBl. S. 335), durch § 5 des Gesetzes vom 28. Juli 2026 (GVBl. S. 401), durch § 16 der Verordnung vom 1. Juli 2026 (GVBl. S. 425) und durch § 8 der Verordnung vom 24. Juli 2026 (GVBl. S. 520) geändert worden ist
+Fachakademieordnung (FakO) vom 9. Mai 2017 (GVBl. S. 118, BayRS 2236-9-1-4-K), die zuletzt durch § 27 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 43b Abs. 2 Fachober- und Berufsoberschulordnung vom 28.8.2017 (GVBl. S. 451)
 2. V zur Änd. der Fachakademieordnung vom 24.1.2018 (GVBl. S. 32)
@@ -25,3 +25,4 @@ Fachakademieordnung (FakO) vom 9. Mai 2017 (GVBl. S. 118, BayRS 2236-9-1-4-K), d
 18. § 5 Gesetz zur Änderung des Bayerischen Kinderbildungs- und -betreuungsgesetzes und weiterer Rechtsvorschriften vom 28.7.2026 (GVBl. S. 401)
 19. § 16 Verordnung zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 1.7.2026 (GVBl. S. 425)
 20. § 8 Verordnung zur Änderung der Schulerrichtungsverordnung und weiterer Rechtsvorschriften vom 24.7.2026 (GVBl. S. 520)
+21. § 27 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
