@@ -3,7 +3,7 @@
 Vom 28. August 2017
 (GVBl. S. 451)
 BayRS 2236-7-1-K
-Fachober- und Berufsoberschulordnung (FOBOSO) vom 28. August 2017 (GVBl. S. 451, BayRS 2236-7-1-K), die zuletzt durch § 7 der Verordnung vom 19. Juni 2026 (GVBl. S. 335) geändert worden ist
+Fachober- und Berufsoberschulordnung (FOBOSO) vom 28. August 2017 (GVBl. S. 451, BayRS 2236-7-1-K), die zuletzt durch § 26 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 7 V zur Änderung von Schulordnungen zum Schuljahr 2018/2019 vom 19.6.2018 (GVBl. S. 552)
 2. § 1 Abs. 241 V zur Anpassung des Landesrechts an die geltende Geschäftsverteilung vom 26.3.2019 (GVBl. S. 98)
@@ -18,3 +18,4 @@ Fachober- und Berufsoberschulordnung (FOBOSO) vom 28. August 2017 (GVBl. S. 451,
 11. § 12 Verordnung zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 2.7.2025 (GVBl. S. 272)
 12. § 11 Verordnung zur Änderung der Verordnung Zulassungs- und Ausbildungsordnung berufliche Schulen und weiterer Rechtsvorschriften vom 4.7.2025 (GVBl. S. 298)
 13. § 7 Verordnung zur Änderung der Qualifikationsverordnung Fachlehrkräfte und weiterer Rechtsvorschriften vom 19.6.2026 (GVBl. S. 335)
+14. § 26 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
