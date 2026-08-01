@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 31. Mai 2000
 (GVBl. S. 455, 633)
 BayRS 2230-7-1-K
-Bayerisches Schulfinanzierungsgesetz (BaySchFG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 455, 633, BayRS 2230-7-1-K), das zuletzt durch Verordnung vom 30. Oktober 2026 (GVBl. S. 719) geändert worden ist
+Bayerisches Schulfinanzierungsgesetz (BaySchFG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 455, 633, BayRS 2230-7-1-K), das zuletzt durch Verordnung vom 1. Dezember 2026 (GVBl. S. 861) geändert worden ist
 Änderungen
 1. § 41 Zweites G zur Anpassung des Landesrechts an den Euro vom 24.4.2001 (GVBl. S. 140)
 2. § 4 Zweites NachtragshaushaltsG 2002 vom 24.12.2001 (GVBl. S. 984)
@@ -66,3 +66,4 @@ Bayerisches Schulfinanzierungsgesetz (BaySchFG) in der Fassung der Bekanntmachun
 59. Gesetz zur Änderung des Bayerischen Schulfinanzierungsgesetzes vom 28.7.2026 (GVBl. S. 398)
 60. Verordnung zur Änderung des Bayerischen Schulfinanzierungsgesetzes vom 7.7.2026 (GVBl. S. 519)
 61. Verordnung zur Änderung des Bayerischen Schulfinanzierungsgesetzes vom 30.10.2026 (GVBl. S. 719)
+62. Verordnung zur Änderung des Bayerischen Schulfinanzierungsgesetzes vom 1.12.2026 (GVBl. S. 861)
