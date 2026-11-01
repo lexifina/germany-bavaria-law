@@ -1,4 +1,5 @@
 # Verordnung über die staatlichen Zuschüsse für Fachhochschulen oder Fachhochschulstudiengänge in kirchlicher Trägerschaft
+(BayFHKiTrZV)
 Vom 25. September 1998
 (GVBl. S. 884)
 BayRS 2210-6-2-WK
