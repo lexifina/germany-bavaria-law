@@ -3,7 +3,7 @@
 Vom 16. Juni 2015
 (GVBl. S. 184)
 BayRS 2015-1-1-V
-Zuständigkeitsverordnung (ZustV) vom 16. Juni 2015 (GVBl. S. 184, BayRS 2015-1-1-V), die zuletzt durch Verordnung vom 21. September 2026 (GVBl. S. 606) geändert worden ist
+Zuständigkeitsverordnung (ZustV) vom 16. Juni 2015 (GVBl. S. 184, BayRS 2015-1-1-V), die zuletzt durch § 1 der Verordnung vom 1. Dezember 2026 (GVBl. S. 833) und durch Verordnung vom 19. November 2026 (GVBl. S. 845) geändert worden ist
 Änderungen
 1. § 1 ÄndV vom 8.12.2015 (GVBl. S. 438)
 2. § 1 ÄndV vom 8.3.2016 (GVBl. S. 42)
@@ -89,3 +89,5 @@ Zuständigkeitsverordnung (ZustV) vom 16. Juni 2015 (GVBl. S. 184, BayRS 2015-1-
 82. §§ 1 und 2 Verordnung zur Änderung der Zuständigkeitsverordnung vom 28.7.2026 (GVBl. S. 559)
 83. Verordnung zur Änderung der Zuständigkeitsverordnung vom 28.7.2026 (GVBl. S. 561)
 84. Verordnung zur Änderung der Zuständigkeitsverordnung vom 21.9.2026 (GVBl. S. 606)
+85. § 1 Verordnung zur Änderung der Zuständigkeitsverordnung und der Gerichtszahlungsverordnung vom 1.12.2026 (GVBl. S. 833)
+86. Verordnung zur Änderung der Zuständigkeitsverordnung vom 19.11.2026 (GVBl. S. 845)
