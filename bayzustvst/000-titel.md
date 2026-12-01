@@ -3,7 +3,7 @@
 Vom 1. Dezember 2005
 (GVBl. S. 596)
 BayRS 601-2-F
-Steuer-Zuständigkeitsverordnung (ZustVSt) vom 1. Dezember 2005 (GVBl. S. 596, BayRS 601-2-F), die zuletzt durch die §§ 1, 2, 3 und 4 der Verordnung vom 7. August 2026 (GVBl. S. 574) geändert worden ist
+Steuer-Zuständigkeitsverordnung (ZustVSt) vom 1. Dezember 2005 (GVBl. S. 596, BayRS 601-2-F), die zuletzt durch Verordnung vom 24. November 2026 (GVBl. S. 851) geändert worden ist
 Änderungen
 1. § 1 ÄndV vom 5.1.2007 (GVBl. S. 56)
 2. § 1 Zweite ÄndV vom 20.1.2008 (GVBl. S. 28)
@@ -33,3 +33,4 @@ Steuer-Zuständigkeitsverordnung (ZustVSt) vom 1. Dezember 2005 (GVBl. S. 596, B
 26. §§ 1, 2, 3 Verordnung zur Änderung der Steuer-Zuständigkeitsverordnung vom 11.9.2025 (GVBl. S. 526)
 27. §§ 1 und 2 Verordnung zur Änderung der Steuer-Zuständigkeitsverordnung vom 5.11.2025 (GVBl. S. 586, 731)
 28. §§ 1, 2, 3, 4 Verordnung zur Änderung der Steuer-Zuständigkeitsverordnung vom 7.8.2026 (GVBl. S. 574)
+29. Verordnung zur Änderung der Steuer-Zuständigkeitsverordnung vom 24.11.2026 (GVBl. S. 851)

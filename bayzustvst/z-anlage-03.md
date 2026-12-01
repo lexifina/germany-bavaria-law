@@ -136,7 +136,8 @@ Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4
  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens | Deggendorf
 30 | Zwiesel | a) | Grunderwerbsteuer | Dingolfing, Landshut, Straubing
  |  | b) | Erhebung | Deggendorf, Grafenau, Passau, Straubing
- |  | c) | die Feststellung der Grundsteueräquivalenzbeträge, Grundsteuerwerte, Grundsteuermessbeträge und der Grundsteuerzerlegungen | Deggendorf, Dingolfing, Eichstätt, Erding, Grafenau, Ingolstadt, Kempten-Immenstadt, Mittelfranken-West, Nördlingen, Pfaffenhofen, Starnberg, Straubing, Wunsiedel
+ |  | c) | die Feststellung der Grundsteueräquivalenzbeträge, Grundsteuerwerte, Grundsteuermessbeträge und der Grundsteuerzerlegungen | Ansbach, Deggendorf, Dingolfing, Eichstätt, Erding, Grafenau, Ingolstadt, Nördlingen, Pfaffenhofen, Starnberg, Straubing, Wunsiedel
+ |  | c) | die Feststellung der Grundsteueräquivalenzbeträge, Grundsteuerwerte, Grundsteuermessbeträge und der Grundsteuerzerlegungen | Amberg, Deggendorf, Dingolfing, Eggenfelden, Eichstätt, Erding, Grafenau, Ingolstadt, Kaufbeuren, Kempten-Immenstadt, Mittelfranken-Ost, Mittelfranken-West, Nördlingen, Nürnberg, Pfaffenhofen, Starnberg, Straubing, Wunsiedel
  | Regierungsbezirk Oberpfalz |  |  | 
 31 | Amberg | a) | Besteuerung der Körperschaften | Neumarkt i. d. OPf.
  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG | Neumarkt i. d. OPf.
@@ -166,6 +167,7 @@ Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4
  |  | e) | Umsatzsteuerprüfung | Waldsassen
  |  | f) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern | Waldsassen
  |  | g) | Erhebung | Cham, Schwandorf, Waldsassen
+ |  | h) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens | Amberg, Schwandorf
  | Regierungsbezirk Oberfranken |  |  | 
 38 | Bamberg | a) | Grunderwerbsteuer | Bayreuth, Forchheim, Kulmbach
  |  | b) | Liquiditätsprüfung | Forchheim
@@ -227,7 +229,7 @@ Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4
  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern | Obernburg a. Main
  |  | f) | Liquiditätsprüfung | Obernburg a. Main
  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens | Lohr a. Main, Obernburg a.Main
-50 | Bad Kissingen | a) | Besteuerung der Körperschaften | Bad Neustadt a. d. Saale
+51 | Bad Kissingen | a) | Besteuerung der Körperschaften | Bad Neustadt a. d. Saale
  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG | Bad Neustadt a. d. Saale
  |  | c) | Betriebsprüfung | Bad Neustadt a. d. Saale
  |  | d) | Umsatzsteuerprüfung | Bad Neustadt a. d. Saale
