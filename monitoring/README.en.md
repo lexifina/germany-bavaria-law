@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bavaria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 07:18 UTC, BAYERN.RECHT (Bavarian State Chancellery): 39 addresses read; 0 added, 7 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-02 07:16 UTC, BAYERN.RECHT (Bavarian State Chancellery): 32 addresses read; 0 added, 0 changed, 1 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-01 07:18 UTC | changes found | watched |
+| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-02 07:16 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 07:14](checks/2026-12.md#de-bayern-recht-20261202t071456z) | bayern-recht | 32 | 0 | 0 | 1 | 0 (0) | changes found | — |
 | [2026-12-01 07:14](checks/2026-12.md#de-bayern-recht-20261201t071455z) | bayern-recht | 39 | 0 | 7 | 0 | 0 (0) | changes found | [7](https://github.com/lexifina/germany-bavaria-law/compare/368750a9f347...062ff6e4308b) |
 | [2026-11-30 07:15](checks/2026-11.md#de-bayern-recht-20261130t071517z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | changes found | [1](https://github.com/lexifina/germany-bavaria-law/compare/d30c511abeb1...96961bbd5b18) |
 | [2026-11-29 07:13](checks/2026-11.md#de-bayern-recht-20261129t071353z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | no change | — |
