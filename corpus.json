@@ -1,0 +1,21 @@
+{
+ "corpus": "de/bavaria/acts",
+ "path": "germany/bavaria/acts",
+ "acts": 768,
+ "future_branch": "zukunft",
+ "publisher": "Bayerische Staatskanzlei (Bürgerservice BAYERN.RECHT)",
+ "name": "Bavaria",
+ "code": "DE-BY",
+ "language": "de",
+ "coverage": "768 acts, 768 dated versions from 1919-10-01 to 2026-10-27; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1919-10-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Bayerische Staatskanzlei (Bürgerservice BAYERN.RECHT).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
+  "cites": "§ ?{n}([^0-9a-z]|$)"
+ }
+}
