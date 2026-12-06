@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bavaria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 07:16 UTC, BAYERN.RECHT (Bavarian State Chancellery): 44 addresses read; 6 added, 7 changed, 3 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 07:20 UTC, BAYERN.RECHT (Bavarian State Chancellery): 38 addresses read; 3 added, 3 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-05 07:16 UTC | changes found | watched |
+| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-06 07:20 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 07:15](checks/2026-12.md#de-bayern-recht-20261206t071552z) | bayern-recht | 38 | 3 | 3 | 0 | 0 (0) | changes found | — |
 | [2026-12-05 07:14](checks/2026-12.md#de-bayern-recht-20261205t071422z) | bayern-recht | 44 | 6 | 7 | 3 | 0 (0) | changes found | — |
 | [2026-12-04 07:15](checks/2026-12.md#de-bayern-recht-20261204t071510z) | bayern-recht | 35 | 0 | 4 | 6 | 4 (0) | changes found | [1](https://github.com/lexifina/germany-bavaria-law/compare/6675708cd210...5eb92efffff2) |
 | [2026-12-03 07:16](checks/2026-12.md#de-bayern-recht-20261203t071617z) | bayern-recht | 32 | 1 | 0 | 0 | 0 (0) | changes found | — |
