@@ -29,7 +29,7 @@ Each version is dated by the day BAYERN.RECHT says its consolidated text applies
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 The XML of each act becomes one file per provision. Headings of the Teile and Abschnitte stand above the first provision under them. Footnotes and the sentence numbers the portal adds are left out; tables are one line per row, with cells separated by ` | `; images are left out.
 
