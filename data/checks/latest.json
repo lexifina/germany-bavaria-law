@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:43:38Z",
+ "generated": "2026-12-11T07:49:09Z",
  "latest": {
   "bayern-recht|germany/bavaria/acts": {
    "attempt": 1,
@@ -10,37 +10,37 @@
     "method": "read again as the act's whole page on BAYERN.RECHT (/Content/Document/<id>/true; the check reads the XML download): the share of the words of its provision files (not 000-titel.md, whose list of amending acts the page does not print) found on the page, at least 0.98 (tables are joined differently)",
     "rows": [
      {
-      "id": "baynparkv1982-614",
+      "id": "bayforschstg",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayNParkV1982_614/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayForschStG/true",
       "share": 1.0,
       "verdict": "match_new"
      },
      {
-      "id": "baylstifterrg",
+      "id": "bay-791-3-148-u",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayLStiftErrG/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BAY_791_3_148_U/true",
       "share": 1.0,
       "verdict": "match_new"
      },
      {
-      "id": "baypozasozifakv",
+      "id": "baypo-strw",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayPOZASozifaKV/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayPO_StrW/true",
       "share": 1.0,
       "verdict": "match_new"
      },
      {
-      "id": "bayglkrwg",
+      "id": "bayoeffvettieraewo",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayGLKrWG/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayOeffVetTierAeWO/true",
       "share": 1.0,
       "verdict": "match_new"
      },
      {
-      "id": "bayrkg",
+      "id": "bayezg2021",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayRKG/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayEzG2021/true",
       "share": 1.0,
       "verdict": "match_new"
      }
@@ -49,41 +49,47 @@
     "unread": 0
    },
    "census": {
-    "checked": 26,
+    "checked": 28,
     "current": 768,
     "gone": 0,
     "held": 768,
     "newest_at_source": null,
     "newest_in_repo": "baylabv",
     "pending": 0,
-    "repo": 727,
-    "source_in_scope": 727
+    "repo": 725,
+    "source_in_scope": 725
    },
-   "check_id": "de-bayern-recht-20261210T071415Z",
+   "check_id": "de-bayern-recht-20261211T071737Z",
    "commits": null,
    "corpus": "germany/bavaria/acts",
    "error": null,
-   "finished": "2026-12-10T07:15:35Z",
+   "finished": "2026-12-11T07:19:02Z",
    "flags": [],
    "gap": 0,
-   "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (26 read); 145 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
-   "outcome": "no-change",
+   "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (28 read); 145 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
+   "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 32,
+   "requests": 34,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
-    "removed": []
+    "changed": [
+     "BayAGBBiG",
+     "BayDG"
+    ],
+    "removed": [
+     "BayBQFG",
+     "BayDVKommDG"
+    ]
    },
    "snapshot": null,
    "source": "bayern-recht",
-   "started": "2026-12-10T07:14:15Z",
+   "started": "2026-12-11T07:17:37Z",
    "unexplained": 0,
    "update": {},
    "verify": {
@@ -92,7 +98,7 @@
     "explained": 0,
     "method": "the XML download of a thirtieth of the held acts a day (and of every act the Fundstellennachweis shows changed) parsed with the builder's parse.py and compared with the act's folder file for file; acts published by this check counted as compared",
     "ok": true,
-    "versions_checked": 26,
+    "versions_checked": 28,
     "versions_differ": 0
    }
   }
