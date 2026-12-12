@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bayern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-11 07:19 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 34 Adressen gelesen; 0 hinzugefügt, 2 geändert, 2 entfernt; Änderungen gefunden; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-12 07:15 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 36 Adressen gelesen; 2 hinzugefügt, 2 geändert, 0 entfernt; Änderungen gefunden; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bayerische Staatskanzlei)](https://www.gesetze-bayern.de) | `<act>/` | täglich | 2026-12-11 07:19 UTC | Änderungen gefunden | beobachtet |
+| [BAYERN.RECHT (Bayerische Staatskanzlei)](https://www.gesetze-bayern.de) | `<act>/` | täglich | 2026-12-12 07:15 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-12 07:14](checks/2026-12.md#de-bayern-recht-20261212t071419z) | bayern-recht | 36 | 2 | 2 | 0 | 0 (0) | Änderungen gefunden | — |
 | [2026-12-11 07:17](checks/2026-12.md#de-bayern-recht-20261211t071737z) | bayern-recht | 34 | 0 | 2 | 2 | 0 (0) | Änderungen gefunden | — |
 | [2026-12-10 07:14](checks/2026-12.md#de-bayern-recht-20261210t071415z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-09 17:09](checks/2026-12.md#de-bayern-recht-20261209t170957z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
