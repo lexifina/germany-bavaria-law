@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 22. August 1998
 (GVBl. S. 796)
 BayRS 2020-1-1-I
-Gemeindeordnung (GO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVBl. S. 796, 797, BayRS 2020-1-1-I), die zuletzt durch die §§ 1 und 2 des Gesetzes vom 28. Juli 2026 (GVBl. S. 374) geändert worden ist
+Gemeindeordnung (GO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVBl. S. 796, 797, BayRS 2020-1-1-I), die zuletzt durch § 7 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 1 G zur Änd. der GemeindeO und der LandkreisO vom 26.3.1999 (GVBl. S. 86)
 2. § 2 G zur Änd. des Gemeinde- und LandkreiswahlG und anderer kommunalrechtlicher Vorschriften vom 27.12.1999 (GVBl. S. 542)
@@ -42,3 +42,4 @@ Gemeindeordnung (GO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVBl
 35. § 2 G zur Änd. des KommunalabgabenG und weiterer Rechtsvorschriften vom 9.12.2024 (GVBl. S. 573)
 36. § 1 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 23.12.2025 (GVBl. S. 637)
 37. §§ 1 und 2 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 28.7.2026 (GVBl. S. 374)
+38. § 7 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
