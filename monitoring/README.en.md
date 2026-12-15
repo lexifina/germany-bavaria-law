@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bavaria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-14 07:14 UTC, BAYERN.RECHT (Bavarian State Chancellery): 32 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-15 07:22 UTC, BAYERN.RECHT (Bavarian State Chancellery): 84 addresses read; 2 added, 53 changed, 0 removed; changes found; 2 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-14 07:14 UTC | no change | watched |
+| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-15 07:22 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-15 07:18](checks/2026-12.md#de-bayern-recht-20261215t071849z) | bayern-recht | 84 | 2 | 53 | 0 | 2 (0) | changes found | [53](https://github.com/lexifina/germany-bavaria-law/compare/61e752c60acf...8c283945236d) |
 | [2026-12-14 07:13](checks/2026-12.md#de-bayern-recht-20261214t071306z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-13 07:17](checks/2026-12.md#de-bayern-recht-20261213t071736z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-12 07:14](checks/2026-12.md#de-bayern-recht-20261212t071419z) | bayern-recht | 36 | 2 | 2 | 0 | 0 (0) | changes found | — |
