@@ -3,7 +3,7 @@
 Vom 13. März 2008
 (GVBl. S. 180)
 BayRS 2038-3-4-1-1-K
-Lehramtsprüfungsordnung I (LPO I) vom 13. März 2008 (GVBl. S. 180, BayRS 2038-3-4-1-1-K), die zuletzt durch § 1 der Verordnung vom 27. Februar 2025 (GVBl. S. 58) geändert worden ist
+Lehramtsprüfungsordnung I (LPO I) vom 13. März 2008 (GVBl. S. 180, BayRS 2038-3-4-1-1-K), die zuletzt durch § 12 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 1 StUK-Dienstrecht-NeuregelungsV vom 20.5.2011 (GVBl. S. 378)
 2. § 1 ÄndV vom 9.9.2013 (GVBl. S. 589)
@@ -19,3 +19,4 @@ Lehramtsprüfungsordnung I (LPO I) vom 13. März 2008 (GVBl. S. 180, BayRS 2038-
 12. V zur Änd. der Lehramtsprüfungsordnung I vom 28.1.2022 (GVBl. S. 36)
 13. §§ 1, 2 V zur Änd. der Lehramtsprüfungsordnung I vom 12.9.2022 (GVBl. S. 631)
 14. § 1 V zur Änd. der Lehramtsprüfungsordnung I und der Lehramtsprüfungsordnung II vom 27.2.2025 (GVBl. S. 58)
+15. § 12 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
