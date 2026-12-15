@@ -3,7 +3,7 @@
 Vom 5. September 2019
 (GVBl. S. 564)
 BayRS 7803-1-L
-Bayerische Agrarschulordnung (BayAgrSchO) vom 5. September 2019 (GVBl. S. 564, BayRS 7803-1-L), die zuletzt durch § 1 der Verordnung vom 2. Juli 2026 (GVBl. S. 487) geändert worden ist
+Bayerische Agrarschulordnung (BayAgrSchO) vom 5. September 2019 (GVBl. S. 564, BayRS 7803-1-L), die zuletzt durch § 33 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. V zur Änderung der Bayerischen Agrarschulordnung vom 26.1.2020 (GVBl. S. 30)
 2. § 1 V zur Änderung der Bayerischen Agrarschulordnung und weiterer Rechtsvorschriften vom 27.7.2020 (GVBl. S. 432)
@@ -15,3 +15,4 @@ Bayerische Agrarschulordnung (BayAgrSchO) vom 5. September 2019 (GVBl. S. 564, B
 8. § 1 V zur Änderung der Bayerischen Agrarschulordnung vom 13.6.2024 (GVBl. S. 211)
 9. § 1 Verordnung zur Änderung der Bayerischen Agrarschulordnung und weiterer Rechtsvorschriften vom 23.7.2025 (GVBl. S. 418)
 10. § 1 Verordnung zur Änderung der Bayerischen Agrarschulordnung und weiterer Rechtsvorschriften vom 2.7.2026 (GVBl. S. 487)
+11. § 33 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
