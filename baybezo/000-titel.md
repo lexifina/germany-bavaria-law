@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 22. August 1998
 (GVBl. S. 850)
 BayRS 2020-4-2-I
-Bezirksordnung (BezO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVBl. S. 850, BayRS 2020-4-2-I), die zuletzt durch die §§ 5 und 6 des Gesetzes vom 28. Juli 2026 (GVBl. S. 374) geändert worden ist
+Bezirksordnung (BezO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVBl. S. 850, BayRS 2020-4-2-I), die zuletzt durch § 10 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 4 G zur Änd. des Gemeinde- und LandkreiswahlG und anderer kommunalrechtlicher Vorschriften vom 27.12.1999 (GVBl. S. 542)
 2. § 14 Zweites G zur Anpassung des Landesrechts an den Euro vom 24.4.2001 (GVBl. S. 140)
@@ -35,3 +35,4 @@ Bezirksordnung (BezO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVB
 28. § 4 G zur Änd. des KommunalabgabenG und weiterer Rechtsvorschriften vom 9.12.2024 (GVBl. S. 573)
 29. § 3 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 23.12.2025 (GVBl. S. 637)
 30. §§ 5 und 6 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 28.7.2026 (GVBl. S. 374)
+31. § 10 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
