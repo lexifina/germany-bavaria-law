@@ -1,0 +1,2 @@
+# Art. 42b Sicherungsbescheid
+Hat ein Antragsteller die für die Erteilung einer Genehmigung erforderlichen Unterlagen vollständig eingereicht, ordnet die Behörde auf seinen Antrag durch Verwaltungsakt an, dass für das Vorhaben die Sach- und Rechtslage und der Stand der Technik bei Erlass des Sicherungsbescheids maßgeblich bleiben. Die Bindungswirkung des Sicherungsbescheids entfällt, soweit eine an seiner Stelle erteilte Genehmigung widerrufen oder zurückgenommen werden könnte.

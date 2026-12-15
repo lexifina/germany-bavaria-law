@@ -3,7 +3,7 @@
 Vom 23. Dezember 1976
 (BayRS II S. 213)
 BayRS 2010-1-I
-Bayerisches Verwaltungsverfahrensgesetz (BayVwVfG) in der in der Bayerischen Rechtssammlung (BayRS 2010-1-I) veröffentlichten bereinigten Fassung, das zuletzt durch § 1 des Gesetzes vom 9. Dezember 2024 (GVBl. S. 570) und durch § 1 des Gesetzes vom 23. Dezember 2024 (GVBl. S. 599) geändert worden ist
+Bayerisches Verwaltungsverfahrensgesetz (BayVwVfG) in der in der Bayerischen Rechtssammlung (BayRS 2010-1-I) veröffentlichten bereinigten Fassung, das zuletzt durch die §§ 3, 4 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 1 ÄndG vom 23.7.1985 (GVBl. S. 269)
 2. § 1 Zweites ÄndG vom 24.7.1990 (GVBl. S. 235)
@@ -24,3 +24,4 @@ Bayerisches Verwaltungsverfahrensgesetz (BayVwVfG) in der in der Bayerischen Rec
 17. § 3 G zur Änderung des Gesetzes zur Ausführung des Betreuungsgesetzes und weiterer Rechtsvorschriften vom 23.12.2022 (GVBl. S. 718)
 18. § 1 G zur Erleichterung des Ehrenamts vom 9.12.2024 (GVBl. S. 570)
 19. § 1 G zur Änd. des Bayerischen VerwaltungsverfahrensG und weiterer Rechtsvorschriften vom 23.12.2024 (GVBl. S. 599)
+20. §§ 3, 4 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
