@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 22. August 1998
 (GVBl. S. 826)
 BayRS 2020-3-1-I
-Landkreisordnung (LKrO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVBl. S. 826, BayRS 2020-3-1-I), die zuletzt durch die §§ 3 und 4 des Gesetzes vom 28. Juli 2026 (GVBl. S. 374) geändert worden ist
+Landkreisordnung (LKrO) in der Fassung der Bekanntmachung vom 22. August 1998 (GVBl. S. 826, BayRS 2020-3-1-I), die zuletzt durch § 9 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 2 G zur Änd. der GemeindeO und der LandkreisO vom 26.3.1999 (GVBl. S. 86)
 2. § 3 G zur Änd. des Gemeinde- und LandkreiswahlG und and. kommunalrechtl. Vorschriften vom 27.12.1999 (GVBl. S. 542)
@@ -35,3 +35,4 @@ Landkreisordnung (LKrO) in der Fassung der Bekanntmachung vom 22. August 1998 (G
 28. § 3 G zur Änd. des KommunalabgabenG und weiterer Rechtsvorschriften vom 9.12.2024 (GVBl. S. 573)
 29. § 2 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 23.12.2025 (GVBl. S. 637)
 30. §§ 3 und 4 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 28.7.2026 (GVBl. S. 374)
+31. § 9 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
