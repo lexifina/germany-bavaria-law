@@ -3,7 +3,7 @@
 Vom 18. Juli 2007
 (GVBl. S. 458, ber. S. 585)
 BayRS 2234-2-K
-Realschulordnung (RSO) vom 18. Juli 2007 (GVBl. S. 458, 585, BayRS 2234-2-K), die zuletzt durch § 10 der Verordnung vom 1. Juli 2026 (GVBl. S. 425) geändert worden ist
+Realschulordnung (RSO) vom 18. Juli 2007 (GVBl. S. 458, 585, BayRS 2234-2-K), die zuletzt durch § 21 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 2 V zur Änd. der VolksschulO, der RealschulO und der GymnasialschulO vom 6.7.2009 (GVBl. S. 308)
 2. § 1 Nr. 250 V zur Anpassung des Landesrechts an die geltende Geschäftsverteilung vom 22.7.2014 (GVBl. S. 286)
@@ -17,3 +17,4 @@ Realschulordnung (RSO) vom 18. Juli 2007 (GVBl. S. 458, 585, BayRS 2234-2-K), di
 10. § 7 V zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 4.7.2024 (GVBl. S. 281)
 11. § 5 Verordnung zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 2.7.2025 (GVBl. S. 272)
 12. § 10 Verordnung zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 1.7.2026 (GVBl. S. 425)
+13. § 21 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
