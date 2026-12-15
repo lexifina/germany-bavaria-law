@@ -4,7 +4,7 @@ Vom 4. März 2013
 (GVBl. S. 116)
 (KWMBl. S. 106)
 BayRS 2232-3-K
-Mittelschulordnung (MSO) vom 4. März 2013 (GVBl. S. 116, BayRS 2232-3-K), die zuletzt durch § 6 der Verordnung vom 1. Juli 2026 (GVBl. S. 425) geändert worden ist
+Mittelschulordnung (MSO) vom 4. März 2013 (GVBl. S. 116, BayRS 2232-3-K), die zuletzt durch § 20 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 1 ÄndV vom 15.7.2014 (GVBl. S. 276)
 2. § 1 Nr. 244 V zur Anpassung des LandesR an die geltende Geschäftsverteilung vom 22.7.2014 (GVBl. S. 286)
@@ -23,3 +23,4 @@ Mittelschulordnung (MSO) vom 4. März 2013 (GVBl. S. 116, BayRS 2232-3-K), die z
 15. § 5 V zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 4.7.2024 (GVBl. S. 281)
 16. § 4 Verordnung zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 2.7.2025 (GVBl. S. 272)
 17. § 6 Verordnung zur Änderung der Bayerischen Schulordnung und weiterer Rechtsvorschriften vom 1.7.2026 (GVBl. S. 425)
+18. § 20 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
