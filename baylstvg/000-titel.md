@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 13. Dezember 1982
 (BayRS II S. 241)
 BayRS 2011-2-I
-Landesstraf- und Verordnungsgesetz (LStVG) in der in der Bayerischen Rechtssammlung (BayRS 2011-2-I) veröffentlichten bereinigten Fassung, das zuletzt durch § 2 des Gesetzes vom 9. Dezember 2024 (GVBl. S. 570) geändert worden ist
+Landesstraf- und Verordnungsgesetz (LStVG) in der in der Bayerischen Rechtssammlung (BayRS 2011-2-I) veröffentlichten bereinigten Fassung, das zuletzt durch § 6 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. Art. 7 Abs. 4 G zur Ausführung des BetreuungsG vom 27.12.1991 (GVBl. S. 496, geänd. durch G v. 28.6.2000 (GVBl S. 366))
 2. § 1 ÄndG vom 10.6.1992 (GVBl. S. 152)
@@ -37,3 +37,4 @@ Landesstraf- und Verordnungsgesetz (LStVG) in der in der Bayerischen Rechtssamml
 30. § 3 G zur Änderung des Polizeiaufgabengesetzes und weiterer Rechtsvorschriften vom 23.7.2024 (GVBl. S. 247)
 31. § 2 Bayerisches Cannabisfolgenbegrenzungsgesetz vom 23.7.2024 (GVBl. S. 254)
 32. § 2 G zur Erleichterung des Ehrenamts vom 9.12.2024 (GVBl. S. 570)
+33. § 6 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
