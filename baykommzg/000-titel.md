@@ -3,7 +3,7 @@
 in der Fassung der Bekanntmachung vom 20. Juni 1994
 (GVBl. S. 555; 1995 S. 98)
 BayRS 2020-6-1-I
-Gesetz über die kommunale Zusammenarbeit (KommZG) in der Fassung der Bekanntmachung vom 20. Juni 1994 (GVBl. S. 555, 1995, S. 98, BayRS 2020-6-1-I), das zuletzt durch die §§ 7 und 8 des Gesetzes vom 28. Juli 2026 (GVBl. S. 374) geändert worden ist
+Gesetz über die kommunale Zusammenarbeit (KommZG) in der Fassung der Bekanntmachung vom 20. Juni 1994 (GVBl. S. 555, 1995, S. 98, BayRS 2020-6-1-I), das zuletzt durch § 11 des Gesetzes vom 8. Dezember 2026 (GVBl. S. 726) geändert worden ist
 Änderungen
 1. § 4 G zur Regelung von Fragen kommunaler Entschädigungen und Vergütungen sowie zur Änd. des SparkassenG vom 10.8.1994 (GVBl. S. 761)
 2. § 6 G zur Änd. des kommunalen Wirtschaftsrechts vom 26.7.1995 (GVBl. S. 376)
@@ -27,3 +27,4 @@ Gesetz über die kommunale Zusammenarbeit (KommZG) in der Fassung der Bekanntmac
 20. § 8 G zur Änderung des Gemeinde- und Landkreiswahlgesetzes und weiterer Rechtsvorschriften vom 24.7.2023 (GVBl. S. 385, 586)
 21. § 4 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 23.12.2025 (GVBl. S. 637)
 22. §§ 7 und 8 Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften vom 28.7.2026 (GVBl. S. 374)
+23. § 11 Fünftes Modernisierungsgesetz Bayern vom 8.12.2026 (GVBl. S. 726)
