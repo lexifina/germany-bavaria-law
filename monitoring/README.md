@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bayern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-16 07:15 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 32 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 2 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-17 07:21 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 32 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; Änderungen gefunden; 3 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `audit-disagrees`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bayerische Staatskanzlei)](https://www.gesetze-bayern.de) | `<act>/` | täglich | 2026-12-16 07:15 UTC | keine Änderung | beobachtet |
+| [BAYERN.RECHT (Bayerische Staatskanzlei)](https://www.gesetze-bayern.de) | `<act>/` | täglich | 2026-12-17 07:21 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-17 07:20](checks/2026-12.md#de-bayern-recht-20261217t072000z) | bayern-recht | 32 | 0 | 0 | 0 | 3 (0) | Änderungen gefunden `audit-disagrees` | [1](https://github.com/lexifina/germany-bavaria-law/compare/3b1f3591683e...bdfd7c20b57d) |
 | [2026-12-16 07:14](checks/2026-12.md#de-bayern-recht-20261216t071401z) | bayern-recht | 32 | 0 | 0 | 0 | 2 (0) | keine Änderung | — |
 | [2026-12-15 07:18](checks/2026-12.md#de-bayern-recht-20261215t071849z) | bayern-recht | 84 | 2 | 53 | 0 | 2 (0) | Änderungen gefunden | [53](https://github.com/lexifina/germany-bavaria-law/compare/61e752c60acf...8c283945236d) |
 | [2026-12-14 07:13](checks/2026-12.md#de-bayern-recht-20261214t071306z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |

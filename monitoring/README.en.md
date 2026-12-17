@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bavaria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-16 07:15 UTC, BAYERN.RECHT (Bavarian State Chancellery): 32 addresses read; 0 added, 0 changed, 0 removed; no change; 2 not published, 0 of them with no reason.
+**Last check:** 2026-12-17 07:21 UTC, BAYERN.RECHT (Bavarian State Chancellery): 32 addresses read; 0 added, 0 changed, 0 removed; changes found; 3 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-16 07:15 UTC | no change | watched |
+| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2026-12-17 07:21 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-17 07:20](checks/2026-12.md#de-bayern-recht-20261217t072000z) | bayern-recht | 32 | 0 | 0 | 0 | 3 (0) | changes found `audit-disagrees` | [1](https://github.com/lexifina/germany-bavaria-law/compare/3b1f3591683e...bdfd7c20b57d) |
 | [2026-12-16 07:14](checks/2026-12.md#de-bayern-recht-20261216t071401z) | bayern-recht | 32 | 0 | 0 | 0 | 2 (0) | no change | — |
 | [2026-12-15 07:18](checks/2026-12.md#de-bayern-recht-20261215t071849z) | bayern-recht | 84 | 2 | 53 | 0 | 2 (0) | changes found | [53](https://github.com/lexifina/germany-bavaria-law/compare/61e752c60acf...8c283945236d) |
 | [2026-12-14 07:13](checks/2026-12.md#de-bayern-recht-20261214t071306z) | bayern-recht | 32 | 0 | 0 | 0 | 0 (0) | no change | — |
