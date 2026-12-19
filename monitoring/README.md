@@ -6,18 +6,30 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bayern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-17 07:21 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 32 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; Änderungen gefunden; 3 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `audit-disagrees`.
+**Letzte Prüfung:** 2026-12-19 15:02 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 30 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 5 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bayerische Staatskanzlei)](https://www.gesetze-bayern.de) | `<act>/` | täglich | 2026-12-17 07:21 UTC | Änderungen gefunden | beobachtet |
+| [BAYERN.RECHT (Bayerische Staatskanzlei)](https://www.gesetze-bayern.de) | `<act>/` | täglich | 2026-12-17 07:21 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-19 15:01](checks/2026-12.md#de-bayern-recht-20261219t150108z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-19 12:01](checks/2026-12.md#de-bayern-recht-20261219t120108z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-19 11:01](checks/2026-12.md#de-bayern-recht-20261219t110103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-19 10:01](checks/2026-12.md#de-bayern-recht-20261219t100103z) | bayern-recht | 29 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-19 09:01](checks/2026-12.md#de-bayern-recht-20261219t090103z) | bayern-recht | 29 | 0 | 0 | 0 | 4 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-19 08:01](checks/2026-12.md#de-bayern-recht-20261219t080103z) | bayern-recht | 29 | 0 | 0 | 0 | 4 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-19 07:16](checks/2026-12.md#de-bayern-recht-20261219t071636z) | bayern-recht | 28 | 0 | 0 | 0 | 4 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 12:01](checks/2026-12.md#de-bayern-recht-20261218t120103z) | bayern-recht | 28 | 0 | 0 | 0 | 3 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 11:01](checks/2026-12.md#de-bayern-recht-20261218t110110z) | bayern-recht | 28 | 0 | 0 | 0 | 3 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 09:01](checks/2026-12.md#de-bayern-recht-20261218t090103z) | bayern-recht | 28 | 0 | 0 | 0 | 3 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 08:01](checks/2026-12.md#de-bayern-recht-20261218t080104z) | bayern-recht | 28 | 0 | 0 | 0 | 3 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 07:18](checks/2026-12.md#de-bayern-recht-20261218t071801z) | bayern-recht | 27 | 0 | 0 | 0 | 3 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-17 07:20](checks/2026-12.md#de-bayern-recht-20261217t072000z) | bayern-recht | 32 | 0 | 0 | 0 | 3 (0) | Änderungen gefunden `audit-disagrees` | [1](https://github.com/lexifina/germany-bavaria-law/compare/3b1f3591683e...bdfd7c20b57d) |
 | [2026-12-16 07:14](checks/2026-12.md#de-bayern-recht-20261216t071401z) | bayern-recht | 32 | 0 | 0 | 0 | 2 (0) | keine Änderung | — |
 | [2026-12-15 07:18](checks/2026-12.md#de-bayern-recht-20261215t071849z) | bayern-recht | 84 | 2 | 53 | 0 | 2 (0) | Änderungen gefunden | [53](https://github.com/lexifina/germany-bavaria-law/compare/61e752c60acf...8c283945236d) |

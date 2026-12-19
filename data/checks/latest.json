@@ -1,90 +1,35 @@
 {
- "generated": "2026-12-17T07:51:44Z",
+ "generated": "2026-12-19T15:02:28Z",
  "latest": {
   "bayern-recht|germany/bavaria/acts": {
-   "attempt": 1,
-   "audit": {
-    "match_neither": 1,
-    "match_new": 4,
-    "match_old": 0,
-    "method": "read again as the act's whole page on BAYERN.RECHT (/Content/Document/<id>/true; the check reads the XML download): the share of the words of its provision files (not 000-titel.md, whose list of amending acts the page does not print) found on the page, at least 0.98 (tables are joined differently)",
-    "rows": [
-     {
-      "id": "bayvogev06",
-      "published": true,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayVoGEV06/true",
-      "share": 1.0,
-      "verdict": "match_new"
-     },
-     {
-      "id": "baydbauv",
-      "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayDBauV/true",
-      "share": 1.0,
-      "verdict": "match_new"
-     },
-     {
-      "id": "bayforgdv",
-      "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayFoRGDV/true",
-      "share": 0.9742,
-      "verdict": "match_neither"
-     },
-     {
-      "id": "bayzlv",
-      "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayZLV/true",
-      "share": 1.0,
-      "verdict": "match_new"
-     },
-     {
-      "id": "bayuig",
-      "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayUIG/true",
-      "share": 1.0,
-      "verdict": "match_new"
-     }
-    ],
-    "sampled": 5,
-    "unread": 0
-   },
+   "attempt": 7,
+   "audit": null,
    "census": {
-    "checked": 25,
-    "current": 767,
-    "gone": 1,
+    "checked": 768,
+    "current": 765,
+    "gone": 0,
     "held": 768,
     "newest_at_source": null,
     "newest_in_repo": "bayzuwvadwag",
-    "pending": 0,
+    "pending": 3,
     "repo": 727,
     "source_in_scope": 729
    },
-   "check_id": "de-bayern-recht-20261217T072000Z",
-   "commits": {
-    "count": 1,
-    "from": "3b1f3591683e343a635690aa522c0e0e7c05d719",
-    "to": "bdfd7c20b57da13e9041cad645677a1e2f8fac52"
-   },
+   "check_id": "de-bayern-recht-20261219T150108Z",
+   "commits": null,
    "corpus": "germany/bavaria/acts",
-   "error": null,
-   "finished": "2026-12-17T07:21:37Z",
-   "flags": [
-    {
-     "detail": "1 of 5 read again by a second route disagree",
-     "flag": "audit-disagrees"
-    }
-   ],
-   "gap": 3,
+   "error": "RuntimeError: the builder's append.py failed: previously published part is no longer verified; append stopped: 50-verwaltungsvorschriften-01.json: mismatch: 50-verwaltungsvorschriften-01.json: sha256 mismatch: reviewed afba7a27adbaed83b85c683be9fa4e88ceff1f1282c71c42f6b88b93a9a36d2a, current 4889d54",
+   "finished": "2026-12-19T15:02:26Z",
+   "flags": [],
+   "gap": 5,
    "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (26 read); 145 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
-   "outcome": "changed",
+   "outcome": "failed",
    "published": {
     "added": [],
-    "changed": [
-     "bayvogev06"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 32,
+   "requests": 30,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -94,24 +39,9 @@
    },
    "snapshot": null,
    "source": "bayern-recht",
-   "started": "2026-12-17T07:20:00Z",
+   "started": "2026-12-19T15:01:08Z",
    "unexplained": 0,
-   "update": {
-    "commits": 1,
-    "corrections": 1,
-    "failed": 0,
-    "same": 0,
-    "versions": 0
-   },
-   "verify": {
-    "cycle_days": 30,
-    "examples": [],
-    "explained": 0,
-    "method": "the XML download of a thirtieth of the held acts a day (and of every act the Fundstellennachweis shows changed) parsed with the builder's parse.py and compared with the act's folder file for file; acts published by this check counted as compared",
-    "ok": true,
-    "versions_checked": 25,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
