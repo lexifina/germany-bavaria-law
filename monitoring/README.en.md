@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bavaria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-19 15:02 UTC, BAYERN.RECHT (Bavarian State Chancellery): 30 addresses read; 0 added, 0 changed, 0 removed; the check failed; 5 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 15:02 UTC, BAYERN.RECHT (Bavarian State Chancellery): 30 addresses read; 0 added, 0 changed, 0 removed; the check failed; 5 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,19 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:01](checks/2026-12.md#de-bayern-recht-20261221t150102z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 14:01](checks/2026-12.md#de-bayern-recht-20261221t140103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 13:01](checks/2026-12.md#de-bayern-recht-20261221t130102z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 12:01](checks/2026-12.md#de-bayern-recht-20261221t120102z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 11:01](checks/2026-12.md#de-bayern-recht-20261221t110103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 10:01](checks/2026-12.md#de-bayern-recht-20261221t100102z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 09:01](checks/2026-12.md#de-bayern-recht-20261221t090107z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 08:01](checks/2026-12.md#de-bayern-recht-20261221t080104z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-21 07:13](checks/2026-12.md#de-bayern-recht-20261221t071334z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-20 16:45](checks/2026-12.md#de-bayern-recht-20261220t164511z) | bayern-recht | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-20 12:10](checks/2026-12.md#de-bayern-recht-20261220t121049z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-20 09:01](checks/2026-12.md#de-bayern-recht-20261220t090104z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
+| [2026-12-20 07:13](checks/2026-12.md#de-bayern-recht-20261220t071344z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
 | [2026-12-19 15:01](checks/2026-12.md#de-bayern-recht-20261219t150108z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
 | [2026-12-19 12:01](checks/2026-12.md#de-bayern-recht-20261219t120108z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
 | [2026-12-19 11:01](checks/2026-12.md#de-bayern-recht-20261219t110103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | the check failed | — |
