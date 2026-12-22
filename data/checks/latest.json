@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:02:22Z",
+ "generated": "2026-12-22T15:02:22Z",
  "latest": {
   "bayern-recht|germany/bavaria/acts": {
    "attempt": 9,
@@ -15,11 +15,11 @@
     "repo": 727,
     "source_in_scope": 729
    },
-   "check_id": "de-bayern-recht-20261221T150102Z",
+   "check_id": "de-bayern-recht-20261222T150103Z",
    "commits": null,
    "corpus": "germany/bavaria/acts",
-   "error": "RuntimeError: the builder's append.py failed: previously published part is no longer verified; append stopped: 50-verwaltungsvorschriften-01.json: mismatch: 50-verwaltungsvorschriften-01.json: sha256 mismatch: reviewed afba7a27adbaed83b85c683be9fa4e88ceff1f1282c71c42f6b88b93a9a36d2a, current 64aadbe",
-   "finished": "2026-12-21T15:02:20Z",
+   "error": "RuntimeError: the builder's append.py failed: previously published part is no longer verified; append stopped: 50-verwaltungsvorschriften-01.json: mismatch: 50-verwaltungsvorschriften-01.json: sha256 mismatch: reviewed afba7a27adbaed83b85c683be9fa4e88ceff1f1282c71c42f6b88b93a9a36d2a, current 54244f7",
+   "finished": "2026-12-22T15:02:20Z",
    "flags": [],
    "gap": 5,
    "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (26 read); 145 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
@@ -39,7 +39,7 @@
    },
    "snapshot": null,
    "source": "bayern-recht",
-   "started": "2026-12-21T15:01:02Z",
+   "started": "2026-12-22T15:01:03Z",
    "unexplained": 0,
    "verify": null
   }

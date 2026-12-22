@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bayern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-21 15:02 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 30 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 5 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-22 15:02 UTC, BAYERN.RECHT (Bayerische Staatskanzlei): 30 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 5 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:01](checks/2026-12.md#de-bayern-recht-20261222t150103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 14:01](checks/2026-12.md#de-bayern-recht-20261222t140103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 13:01](checks/2026-12.md#de-bayern-recht-20261222t130103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 12:01](checks/2026-12.md#de-bayern-recht-20261222t120103z) | bayern-recht | 29 | 0 | 0 | 0 | 6 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 11:01](checks/2026-12.md#de-bayern-recht-20261222t110103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 10:01](checks/2026-12.md#de-bayern-recht-20261222t100103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 09:01](checks/2026-12.md#de-bayern-recht-20261222t090103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 08:01](checks/2026-12.md#de-bayern-recht-20261222t080103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 07:15](checks/2026-12.md#de-bayern-recht-20261222t071529z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 15:01](checks/2026-12.md#de-bayern-recht-20261221t150102z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 14:01](checks/2026-12.md#de-bayern-recht-20261221t140103z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 13:01](checks/2026-12.md#de-bayern-recht-20261221t130102z) | bayern-recht | 30 | 0 | 0 | 0 | 5 (0) | die Prüfung ist fehlgeschlagen | — |
