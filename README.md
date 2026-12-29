@@ -12,9 +12,9 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | Act | Versions |
 | --- | --- | ---: |
-| `bayverf/` | Verfassung des Freistaates Bayern (BayRS 100-1-I) | 1 |
-| other folders | the Bavarian Gesetze listed by BAYERN.RECHT, one folder per act (by its document id, e.g. `baybo/`) | 1 each |
-| other folders | the Bavarian Rechtsverordnungen listed by BAYERN.RECHT (486), one folder per act (by its document id, e.g. `bayabfzustv/`) | 1 each |
+| `constitution/bayverf/` | Verfassung des Freistaates Bayern (BayRS 100-1-I) | 1 |
+| other folders | the Bavarian Gesetze listed by BAYERN.RECHT, one folder per act (by its document id, e.g. `verordnung/baybo/`) | 1 each |
+| other folders | the Bavarian Rechtsverordnungen listed by BAYERN.RECHT (486), one folder per act (by its document id, e.g. `verordnung/bayabfzustv/`) | 1 each |
 | `bayvwv*` and `bayvv-*` folders | nine Bavarian Verwaltungsvorschriften from BAYERN.RECHT, each with the complete current XML body in one text file | 1 each |
 
 Other Verwaltungsvorschriften and Staatsverträge are not included yet.
