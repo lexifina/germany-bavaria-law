@@ -1,35 +1,88 @@
 {
- "generated": "2026-12-22T15:02:22Z",
+ "generated": "2026-12-29T07:15:20Z",
  "latest": {
   "bayern-recht|germany/bavaria/acts": {
-   "attempt": 9,
-   "audit": null,
-   "census": {
-    "checked": 768,
-    "current": 765,
-    "gone": 0,
-    "held": 768,
-    "newest_at_source": null,
-    "newest_in_repo": "bayzuwvadwag",
-    "pending": 3,
-    "repo": 727,
-    "source_in_scope": 729
+   "attempt": 1,
+   "audit": {
+    "match_neither": 5,
+    "match_new": 0,
+    "match_old": 0,
+    "method": "read again as the act's whole page on BAYERN.RECHT (/Content/Document/<id>/true; the check reads the XML download): the share of the words of its provision files (not 000-titel.md, whose list of amending acts the page does not print) found on the page, at least 0.98 (tables are joined differently)",
+    "rows": [
+     {
+      "id": "bayvwv9421",
+      "published": false,
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayVwV9421/true",
+      "share": 0.0,
+      "verdict": "match_neither"
+     },
+     {
+      "id": "bayagihkg",
+      "published": false,
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayAGIHKG/true",
+      "share": 0.0,
+      "verdict": "match_neither"
+     },
+     {
+      "id": "bay-2220-3-uk",
+      "published": false,
+      "read": "https://www.gesetze-bayern.de/Content/Document/BAY_2220_3_UK/true",
+      "share": 0.0,
+      "verdict": "match_neither"
+     },
+     {
+      "id": "bayagttg",
+      "published": false,
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayAGTTG/true",
+      "share": 0.0,
+      "verdict": "match_neither"
+     },
+     {
+      "id": "baypatanwobefuevo",
+      "published": false,
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayPatAnwOBefUeVO/true",
+      "share": 0.0,
+      "verdict": "match_neither"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
    },
-   "check_id": "de-bayern-recht-20261222T150103Z",
+   "census": {
+    "checked": 0,
+    "current": 0,
+    "gone": 0,
+    "held": 0,
+    "newest_at_source": null,
+    "newest_in_repo": null,
+    "pending": 0,
+    "repo": 0,
+    "source_in_scope": 652
+   },
+   "check_id": "de-bayern-recht-20261229T070652Z",
    "commits": null,
    "corpus": "germany/bavaria/acts",
-   "error": "RuntimeError: the builder's append.py failed: previously published part is no longer verified; append stopped: 50-verwaltungsvorschriften-01.json: mismatch: 50-verwaltungsvorschriften-01.json: sha256 mismatch: reviewed afba7a27adbaed83b85c683be9fa4e88ceff1f1282c71c42f6b88b93a9a36d2a, current 54244f7",
-   "finished": "2026-12-22T15:02:20Z",
-   "flags": [],
-   "gap": 5,
-   "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (26 read); 145 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
-   "outcome": "failed",
+   "error": null,
+   "finished": "2026-12-29T07:07:07Z",
+   "flags": [
+    {
+     "detail": "2 acts new or changed at the source over 7 days ago are not here yet",
+     "flag": "publish-lag"
+    },
+    {
+     "detail": "5 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
+   "gap": 652,
+   "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (0 read); 222 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 30,
+   "requests": 6,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -39,9 +92,18 @@
    },
    "snapshot": null,
    "source": "bayern-recht",
-   "started": "2026-12-22T15:01:03Z",
+   "started": "2026-12-29T07:06:52Z",
    "unexplained": 0,
-   "verify": null
+   "update": {},
+   "verify": {
+    "cycle_days": 30,
+    "examples": [],
+    "explained": 0,
+    "method": "the XML download of a thirtieth of the held acts a day (and of every act the Fundstellennachweis shows changed) parsed with the builder's parse.py and compared with the act's folder file for file; acts published by this check counted as compared",
+    "ok": true,
+    "versions_checked": 0,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
