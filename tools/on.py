@@ -332,13 +332,14 @@ def resolve(commit: str, act: str, unit: str, files: list[str] | None = None) ->
         want = re.compile(rf'{re.escape(act)}/[a-z-]*0*{int(m.group(1))}{re.escape(m.group(2))}\.md$', re.I)  # 78A finds sec-078a
         hits = [f for f in files if want.match(f)]
         # A bare number means the article: "19" is art-019, not a transitional provision numbered 19.
-        arts = [f for f in hits if f.split('/', 1)[1].startswith(('art-', 'art'))]
+        plain = re.compile(r'art-?\d')  # nor art-transitorio-019
+        arts = [f for f in hits if plain.match(f[len(act) + 1:])] or [f for f in hits if f[len(act) + 1:].startswith('art')]
         if len(arts) == 1:
             return arts[0]
         if len(hits) == 1:
             return hits[0]
         if hits:
-            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h.split("/", 1)[1][:-3] for h in hits)}. Give the file name.')
+            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h[len(act) + 1:-3] for h in hits)}. Give the file name.')
     return None
 
 
