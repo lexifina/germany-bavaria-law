@@ -8,8 +8,8 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### BAYERN.RECHT (Bayerische Staatskanzlei) · `germany/bavaria/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-29 07:07 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-31 05:06 UTC**.
 - Vorschriften hier: 0; aktuell gegenüber der Quelle: 0; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
-- Nicht veröffentlicht: 652 (neu an der Quelle, hier noch nicht veröffentlicht: 652); ohne Grund: 0.
+- Nicht veröffentlicht: 655 (neu an der Quelle, hier noch nicht veröffentlicht: 655); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
