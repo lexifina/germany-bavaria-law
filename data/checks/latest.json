@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:12:31Z",
+ "generated": "2027-01-01T05:12:08Z",
  "latest": {
   "bayern-recht|germany/bavaria/acts": {
    "attempt": 1,
@@ -10,37 +10,37 @@
     "method": "read again as the act's whole page on BAYERN.RECHT (/Content/Document/<id>/true; the check reads the XML download): the share of the words of its provision files (not 000-titel.md, whose list of amending acts the page does not print) found on the page, at least 0.98 (tables are joined differently)",
     "rows": [
      {
-      "id": "bayvv-2030-8-3-f-13527",
+      "id": "baybodenschentschv",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayVV_2030_8_3_F_13527/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayBodenschEntschV/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "bayivuabwwpbv",
+      "id": "bayvhbst",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayIVUAbwWPBV/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayVHBSt/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "baykelv",
+      "id": "bayheilfuersv",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayKelV/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayHeilfuersV/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "baystaatsrrvg",
+      "id": "bayfakalwv",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayStaatsRRVG/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayFakaLwV/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "bayzustvwm",
+      "id": "baybg",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayZustVWM/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayBG/true",
       "share": 0.0,
       "verdict": "match_neither"
      }
@@ -57,13 +57,13 @@
     "newest_in_repo": null,
     "pending": 0,
     "repo": 0,
-    "source_in_scope": 655
+    "source_in_scope": 654
    },
-   "check_id": "de-bayern-recht-20261231T050614Z",
+   "check_id": "de-bayern-recht-20270101T050605Z",
    "commits": null,
    "corpus": "germany/bavaria/acts",
    "error": null,
-   "finished": "2026-12-31T05:06:30Z",
+   "finished": "2027-01-01T05:06:19Z",
    "flags": [
     {
      "detail": "2 acts new or changed at the source over 7 days ago are not here yet",
@@ -74,7 +74,7 @@
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 655,
+   "gap": 654,
    "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (0 read); 222 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
    "outcome": "changed",
    "published": {
@@ -86,38 +86,15 @@
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "BayVFluLaermVL",
-     "BayVFluLaermVM",
-     "BayVFluLaermVS"
-    ],
-    "changed": [
-     "BayAVHIG",
-     "BayBQFG",
-     "BayBezO",
-     "BayDVAsyl",
-     "BayDiV",
-     "BayGBestVBau",
-     "BayGO",
-     "BayGZVJu",
-     "BayGesVSV",
-     "BayIsraelKultVertrag",
-     "BayKompV",
-     "BayLKrO",
-     "BayLPO_I",
-     "BayNatSchG",
-     "BayNatSchGArt36a_Abs2V",
-     "BayRuFuG",
-     "BayWG",
-     "BayWaldG",
-     "BayZustV",
-     "BayZustVAuslR"
-    ],
-    "removed": []
+    "added": [],
+    "changed": [],
+    "removed": [
+     "BayVSUBodAltV"
+    ]
    },
    "snapshot": null,
    "source": "bayern-recht",
-   "started": "2026-12-31T05:06:14Z",
+   "started": "2027-01-01T05:06:05Z",
    "unexplained": 0,
    "update": {},
    "verify": {
