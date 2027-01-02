@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:12:08Z",
+ "generated": "2027-01-02T07:19:56Z",
  "latest": {
   "bayern-recht|germany/bavaria/acts": {
    "attempt": 1,
@@ -10,37 +10,37 @@
     "method": "read again as the act's whole page on BAYERN.RECHT (/Content/Document/<id>/true; the check reads the XML download): the share of the words of its provision files (not 000-titel.md, whose list of amending acts the page does not print) found on the page, at least 0.98 (tables are joined differently)",
     "rows": [
      {
-      "id": "baybodenschentschv",
+      "id": "baylhafschiffunto",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayBodenschEntschV/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayLHafSchiffUntO/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "bayvhbst",
+      "id": "baybeschgebv",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayVHBSt/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayBeschGebV/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "bayheilfuersv",
+      "id": "bayqualvfl",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayHeilfuersV/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayQualVFL/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "bayfakalwv",
+      "id": "bayschiffsvev",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayFakaLwV/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BaySchiffSvEV/true",
       "share": 0.0,
       "verdict": "match_neither"
      },
      {
-      "id": "baybg",
+      "id": "bayuntvergv",
       "published": false,
-      "read": "https://www.gesetze-bayern.de/Content/Document/BayBG/true",
+      "read": "https://www.gesetze-bayern.de/Content/Document/BayUntVergV/true",
       "share": 0.0,
       "verdict": "match_neither"
      }
@@ -57,13 +57,13 @@
     "newest_in_repo": null,
     "pending": 0,
     "repo": 0,
-    "source_in_scope": 654
+    "source_in_scope": 653
    },
-   "check_id": "de-bayern-recht-20270101T050605Z",
+   "check_id": "de-bayern-recht-20270102T071355Z",
    "commits": null,
    "corpus": "germany/bavaria/acts",
    "error": null,
-   "finished": "2027-01-01T05:06:19Z",
+   "finished": "2027-01-02T07:14:10Z",
    "flags": [
     {
      "detail": "2 acts new or changed at the source over 7 days ago are not here yet",
@@ -74,7 +74,7 @@
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 654,
+   "gap": 653,
    "note": "BAYERN.RECHT's Fundstellennachweis (one page: every act of the BayRS with the notes of each change) compared with the last check's for every held act; the XML of each act it shows changed, of each held act it does not list, and of a thirtieth of the held acts a day was read and compared with the one held (0 read); 222 entries are not Gesetze or Verordnungen (Staatsverträge, Abkommen, Bekanntmachungen, …), outside the builder's lists (NORMTYP ges and rv), counted not listed",
    "outcome": "changed",
    "published": {
@@ -89,12 +89,12 @@
     "added": [],
     "changed": [],
     "removed": [
-     "BayVSUBodAltV"
+     "BayHG2024_2025"
     ]
    },
    "snapshot": null,
    "source": "bayern-recht",
-   "started": "2027-01-01T05:06:05Z",
+   "started": "2027-01-02T07:13:55Z",
    "unexplained": 0,
    "update": {},
    "verify": {

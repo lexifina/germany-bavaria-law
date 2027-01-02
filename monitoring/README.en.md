@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bavaria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-01 05:06 UTC, BAYERN.RECHT (Bavarian State Chancellery): 6 addresses read; 0 added, 0 changed, 1 removed; changes found; 654 not published, 0 of them with no reason. Flags: `publish-lag`, `audit-disagrees`.
+**Last check:** 2027-01-02 07:14 UTC, BAYERN.RECHT (Bavarian State Chancellery): 6 addresses read; 0 added, 0 changed, 1 removed; changes found; 653 not published, 0 of them with no reason. Flags: `publish-lag`, `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2027-01-01 05:06 UTC | changes found | watched |
+| [BAYERN.RECHT (Bavarian State Chancellery)](https://www.gesetze-bayern.de) | `<act>/` | daily | 2027-01-02 07:14 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 07:13](checks/2027-01.md#de-bayern-recht-20270102t071355z) | bayern-recht | 6 | 0 | 0 | 1 | 653 (0) | changes found `publish-lag` `audit-disagrees` | — |
 | [2027-01-01 05:06](checks/2027-01.md#de-bayern-recht-20270101t050605z) | bayern-recht | 6 | 0 | 0 | 1 | 654 (0) | changes found `publish-lag` `audit-disagrees` | — |
 | [2026-12-31 05:06](checks/2026-12.md#de-bayern-recht-20261231t050614z) | bayern-recht | 6 | 3 | 20 | 0 | 655 (0) | changes found `publish-lag` `audit-disagrees` | — |
 | [2026-12-29 07:06](checks/2026-12.md#de-bayern-recht-20261229t070652z) | bayern-recht | 6 | 0 | 0 | 0 | 652 (0) | no change `publish-lag` `audit-disagrees` | — |
@@ -72,8 +73,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 07:15](checks/2026-12.md#de-bayern-recht-20261206t071552z) | bayern-recht | 38 | 3 | 3 | 0 | 0 (0) | changes found | — |
 | [2026-12-05 07:14](checks/2026-12.md#de-bayern-recht-20261205t071422z) | bayern-recht | 44 | 6 | 7 | 3 | 0 (0) | changes found | — |
 | [2026-12-04 07:15](checks/2026-12.md#de-bayern-recht-20261204t071510z) | bayern-recht | 35 | 0 | 4 | 6 | 4 (0) | changes found | [1](https://github.com/lexifina/germany-bavaria-law/compare/6675708cd210...5eb92efffff2) |
-| [2026-12-03 07:16](checks/2026-12.md#de-bayern-recht-20261203t071617z) | bayern-recht | 32 | 1 | 0 | 0 | 0 (0) | changes found | — |
-| [2026-12-02 07:14](checks/2026-12.md#de-bayern-recht-20261202t071456z) | bayern-recht | 32 | 0 | 0 | 1 | 0 (0) | changes found | — |
 
 ## Check it yourself
 

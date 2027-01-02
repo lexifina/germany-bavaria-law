@@ -8,8 +8,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BAYERN.RECHT (Bavarian State Chancellery) · `germany/bavaria/acts`
 
-- The official source last read and every act held here checked against it: **2027-01-01 05:06 UTC**.
+- The official source last read and every act held here checked against it: **2027-01-02 07:14 UTC**.
 - Acts held here: 0; current at the source: 0; changed at the source since the version held here: 0; no longer at the source: 0.
-- Not published: 654 (new at the source, not published here yet: 654); with no reason: 0.
+- Not published: 653 (new at the source, not published here yet: 653); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
